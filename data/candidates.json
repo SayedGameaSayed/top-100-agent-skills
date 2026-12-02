@@ -1,5 +1,5 @@
 {
-  "last_crawled_at": "2026-11-30T18:43:14.958Z",
+  "last_crawled_at": "2026-12-02T01:39:06.495Z",
   "description": "Newly discovered candidate skill repositories awaiting human translation, license review, and safety validation. NEVER rendered on public site until vetted.",
   "candidates": [
     {
@@ -55,6 +55,26 @@
       "review_status": "pending_human_review",
       "safety_warning": "Unverified prompt code. Requires manual review of SKILL.md before promoting to skills.json.",
       "discovered_at": "2026-11-02T15:06:49.136Z"
+    },
+    {
+      "owner": "garrytan",
+      "repo": "gstack",
+      "full_name": "garrytan/gstack",
+      "repo_url": "https://github.com/garrytan/gstack",
+      "stars": 143191,
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
+      ],
+      "deduced_category": "development",
+      "deduced_category_ar": "البرمجة والويب",
+      "review_status": "pending_human_review",
+      "safety_warning": "Unverified prompt code. Requires manual review of SKILL.md before promoting to skills.json.",
+      "discovered_at": "2026-12-02T01:39:02.227Z"
     },
     {
       "owner": "paperclipai",
@@ -644,6 +664,37 @@
       "review_status": "pending_human_review",
       "safety_warning": "Unverified prompt code. Requires manual review of SKILL.md before promoting to skills.json.",
       "discovered_at": "2026-11-01T15:40:42.688Z"
+    },
+    {
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "repo_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 31797,
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "deduced_category": "development",
+      "deduced_category_ar": "البرمجة والويب",
+      "review_status": "pending_human_review",
+      "safety_warning": "Unverified prompt code. Requires manual review of SKILL.md before promoting to skills.json.",
+      "discovered_at": "2026-12-02T01:39:03.453Z"
     },
     {
       "owner": "nanocoai",
@@ -1266,7 +1317,7 @@
       "discovered_at": "2026-11-01T15:40:43.819Z"
     }
   ],
-  "total_candidates": 43,
+  "total_candidates": 45,
   "quarantined_from_audit": [
     {
       "id": "git-workflow",
