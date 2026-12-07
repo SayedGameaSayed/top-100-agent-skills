@@ -5639,6 +5639,58 @@
       "example_prompts_en": [
         "Review this technical documentation draft and refine tone, clarity, and conciseness to match guidelines."
       ]
+    },
+    {
+      "id": "duck1044-heavy-truth",
+      "name": "heavy-truth",
+      "kind": "skill",
+      "category": "code-quality",
+      "featured": false,
+      "github_stars": 1,
+      "difficulty": "beginner",
+      "source": {
+        "owner": "duck1044",
+        "repo": "duck1044/heavy-truth",
+        "repo_url": "https://github.com/duck1044/heavy-truth",
+        "path_in_repo": "",
+        "url": "https://github.com/duck1044/heavy-truth/blob/main/SKILL.md",
+        "url_verified": true
+      },
+      "license": {
+        "type": "MIT",
+        "status": "open",
+        "copy_file_allowed": false
+      },
+      "content_verified": false,
+      "repo_type": "skills",
+      "title_ar": "نقد صريح بلا مجاملة (Heavy Truth)",
+      "summary_ar": "بروتوكول نقد ثابت يوقف المدح المجاني: يفكّك المقدّمات المتحيّزة في السؤال قبل الإجابة، ويصنّف كل ادعاء مفصلي إلى مُتحقَّق أو استنتاج أو غير مُتحقَّق، ويذكر عيوب الفكرة بحدّتها الحقيقية بدل تلطيفها.",
+      "benefits_ar": [
+        "يمنع الوكيل من الموافقة التلقائية على خطتك، فيكشف الثغرة قبل أن تدفع ثمنها.",
+        "يفصل بين ما رآه فعلاً في الملفات والأوامر (مُتحقَّق) وما استنبطه وما لم يتحقق منه، فلا يخلط الحقيقة بالحدس.",
+        "يبقى ثابتاً على رأيه عند الاعتراض بلا دليل، ولا يتراجع إلا بمعطى جديد أو بخطأ في منطقه."
+      ],
+      "use_cases_ar": [
+        "مراجعة خطة أو قرار تقني قبل التنفيذ بدل سماع مجاملة.",
+        "اختبار مقدّمة سؤال متحيّزة مثل «أعطني خمسة أسباب أن هذا الحل أفضل»."
+      ],
+      "example_prompts_ar": [
+        "راجع خطة إطلاق هذا المنتج بصراحة تامة، وبيّن ما تحققت منه وما لم تتحقق منه."
+      ],
+      "title_en": "Heavy Truth — Critiques Without Flattery",
+      "summary_en": "A fixed critique protocol that removes praise and hedging: it dismantles a biased premise before answering, tags every pivotal claim as verified, inference, or unverified, and states flaws at their real severity.",
+      "benefits_en": [
+        "Stops the agent from agreeing with your plan by default, so the weak point surfaces before you pay for it.",
+        "Separates what it actually inspected (verified) from what it deduced (inference) and what it could not check (unverified).",
+        "Holds its verdict when you push back without new evidence, and updates only on a concrete constraint or a flaw in its own reasoning."
+      ],
+      "use_cases_en": [
+        "Reviewing a plan or a technical decision before execution, without sycophancy.",
+        "Testing a loaded prompt such as \"give me five reasons this approach wins\"."
+      ],
+      "example_prompts_en": [
+        "Critique this launch plan with no flattery, and say explicitly what you verified and what you did not."
+      ]
     }
   ],
   "last_updated": "2026-11-01T12:18:51.913Z",
