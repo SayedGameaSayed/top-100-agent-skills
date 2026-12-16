@@ -1,5 +1,5 @@
 {
-  "last_crawled_at": "2026-12-15T00:58:30.564Z",
+  "last_crawled_at": "2026-12-16T02:02:12.898Z",
   "description": "Newly discovered candidate skill repositories awaiting human translation, license review, and safety validation. NEVER rendered on public site until vetted.",
   "candidates": [
     {
@@ -145,6 +145,38 @@
       "review_status": "pending_human_review",
       "safety_warning": "Unverified prompt code. Requires manual review of SKILL.md before promoting to skills.json.",
       "discovered_at": "2026-11-02T15:06:45.118Z"
+    },
+    {
+      "owner": "KnowifyLab",
+      "repo": "Understand-Anything",
+      "full_name": "KnowifyLab/Understand-Anything",
+      "repo_url": "https://github.com/KnowifyLab/Understand-Anything",
+      "stars": 96571,
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "topics": [
+        "antigravity-skills",
+        "business-knowledge",
+        "claude-code",
+        "claude-skills",
+        "codebase-analysis",
+        "codex",
+        "codex-skills",
+        "developer-tools-ai-agent",
+        "gemini-cli-skills",
+        "karpathy-llm-wiki",
+        "knowledge-base",
+        "knowledge-graph",
+        "memory",
+        "opencode-skills",
+        "pi-agent",
+        "understandcode",
+        "vibe-coding"
+      ],
+      "deduced_category": "data-ai",
+      "deduced_category_ar": "البيانات والذكاء الاصطناعي",
+      "review_status": "pending_human_review",
+      "safety_warning": "Unverified prompt code. Requires manual review of SKILL.md before promoting to skills.json.",
+      "discovered_at": "2026-12-16T02:02:09.955Z"
     },
     {
       "owner": "tt-a1i",
@@ -1344,7 +1376,7 @@
       "discovered_at": "2026-11-01T15:40:43.819Z"
     }
   ],
-  "total_candidates": 46,
+  "total_candidates": 47,
   "quarantined_from_audit": [
     {
       "id": "git-workflow",
