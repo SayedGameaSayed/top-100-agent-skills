@@ -1,5 +1,5 @@
 {
-  "last_crawled_at": "2026-12-21T14:35:46.630Z",
+  "last_crawled_at": "2026-12-22T13:41:38.735Z",
   "description": "Newly discovered candidate skill repositories awaiting human translation, license review, and safety validation. NEVER rendered on public site until vetted.",
   "candidates": [
     {
@@ -1162,6 +1162,38 @@
       "discovered_at": "2026-11-01T15:40:43.819Z"
     },
     {
+      "owner": "bubu-brain-com",
+      "repo": "skills",
+      "full_name": "bubu-brain-com/skills",
+      "repo_url": "https://github.com/bubu-brain-com/skills",
+      "stars": 340,
+      "description": "Agent skills for BUBU Brain memory, BUBU DATA over MCP, and PIA-mRNA skill development. Each package includes a SKILL.md, task-specific references and a versioned integrity file. Browse the public catalog and request the next skill.",
+      "topics": [
+        "agent-memory",
+        "agent-skills",
+        "ai-agents",
+        "ai-memory",
+        "bubu-brain",
+        "claude-skills",
+        "codex",
+        "cursor-rules",
+        "integrity-verification",
+        "mcp",
+        "model-context-protocol",
+        "openclaw",
+        "pia-mrna",
+        "rest-api",
+        "sha256",
+        "skill-development",
+        "skill-md"
+      ],
+      "deduced_category": "documents",
+      "deduced_category_ar": "المستندات والملفات",
+      "review_status": "pending_human_review",
+      "safety_warning": "Unverified prompt code. Requires manual review of SKILL.md before promoting to skills.json.",
+      "discovered_at": "2026-12-22T13:41:37.039Z"
+    },
+    {
       "owner": "kleosr",
       "repo": "cursorkleosr",
       "full_name": "kleosr/cursorkleosr",
@@ -1411,7 +1443,7 @@
       "discovered_at": "2026-11-01T15:40:43.819Z"
     }
   ],
-  "total_candidates": 48,
+  "total_candidates": 49,
   "quarantined_from_audit": [
     {
       "id": "git-workflow",
