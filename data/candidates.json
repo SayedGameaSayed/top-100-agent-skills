@@ -1,5 +1,5 @@
 {
-  "last_crawled_at": "2026-12-22T13:41:38.735Z",
+  "last_crawled_at": "2026-12-23T13:20:21.514Z",
   "description": "Newly discovered candidate skill repositories awaiting human translation, license review, and safety validation. NEVER rendered on public site until vetted.",
   "candidates": [
     {
@@ -924,6 +924,26 @@
       "discovered_at": "2026-11-01T15:40:43.819Z"
     },
     {
+      "owner": "sanjeed5",
+      "repo": "awesome-cursor-rules-mdc",
+      "full_name": "sanjeed5/awesome-cursor-rules-mdc",
+      "repo_url": "https://github.com/sanjeed5/awesome-cursor-rules-mdc",
+      "stars": 3587,
+      "description": "Curated list of awesome Cursor Rules .mdc files",
+      "topics": [
+        "ai-coding",
+        "awesome-list",
+        "cursor",
+        "cursor-rules",
+        "mdc"
+      ],
+      "deduced_category": "documents",
+      "deduced_category_ar": "المستندات والملفات",
+      "review_status": "pending_human_review",
+      "safety_warning": "Unverified prompt code. Requires manual review of SKILL.md before promoting to skills.json.",
+      "discovered_at": "2026-12-23T13:20:19.773Z"
+    },
+    {
       "owner": "ciembor",
       "repo": "agent-rules-books",
       "full_name": "ciembor/agent-rules-books",
@@ -1443,7 +1463,7 @@
       "discovered_at": "2026-11-01T15:40:43.819Z"
     }
   ],
-  "total_candidates": 49,
+  "total_candidates": 50,
   "quarantined_from_audit": [
     {
       "id": "git-workflow",
