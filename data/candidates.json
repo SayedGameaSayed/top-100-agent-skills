@@ -1,5 +1,5 @@
 {
-  "last_crawled_at": "2026-12-25T13:18:58.016Z",
+  "last_crawled_at": "2026-12-26T12:39:18.559Z",
   "description": "Newly discovered candidate skill repositories awaiting human translation, license review, and safety validation. NEVER rendered on public site until vetted.",
   "candidates": [
     {
@@ -1214,6 +1214,41 @@
       "discovered_at": "2026-12-22T13:41:37.039Z"
     },
     {
+      "owner": "Chauhanfatih",
+      "repo": "cursor-project-rules",
+      "full_name": "Chauhanfatih/cursor-project-rules",
+      "repo_url": "https://github.com/Chauhanfatih/cursor-project-rules",
+      "stars": 339,
+      "description": "Cursor Project Rules; reusable AI coding rule sets for Cursor; project scoping, rule versioning, team sharing across workspaces.",
+      "topics": [
+        "agent",
+        "beginner-cursor-project-rules",
+        "copilot",
+        "cursor",
+        "cursor-chinese-tutorial",
+        "cursor-pro",
+        "cursor-project-rules",
+        "cursor-project-rules-basics",
+        "cursor-project-rules-desktop",
+        "cursor-project-rules-pc",
+        "cursor-project-rules-review",
+        "cursor-project-rules-tutorial",
+        "cursor-project-rules-windows",
+        "cursor-rules",
+        "cursor-rules-alternative",
+        "cursor-rules-backend-api-platform",
+        "cursor-skills",
+        "cursor-tutorial",
+        "productivity",
+        "windsurf"
+      ],
+      "deduced_category": "development",
+      "deduced_category_ar": "البرمجة والويب",
+      "review_status": "pending_human_review",
+      "safety_warning": "Unverified prompt code. Requires manual review of SKILL.md before promoting to skills.json.",
+      "discovered_at": "2026-12-26T12:39:16.903Z"
+    },
+    {
       "owner": "kleosr",
       "repo": "cursorkleosr",
       "full_name": "kleosr/cursorkleosr",
@@ -1463,7 +1498,7 @@
       "discovered_at": "2026-11-01T15:40:43.819Z"
     }
   ],
-  "total_candidates": 50,
+  "total_candidates": 51,
   "quarantined_from_audit": [
     {
       "id": "git-workflow",
