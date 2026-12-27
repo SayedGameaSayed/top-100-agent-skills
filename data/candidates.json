@@ -1,5 +1,5 @@
 {
-  "last_crawled_at": "2026-12-26T12:39:18.559Z",
+  "last_crawled_at": "2026-12-27T12:51:11.386Z",
   "description": "Newly discovered candidate skill repositories awaiting human translation, license review, and safety validation. NEVER rendered on public site until vetted.",
   "candidates": [
     {
@@ -1123,6 +1123,41 @@
       "discovered_at": "2026-11-30T18:43:13.224Z"
     },
     {
+      "owner": "Moreiramarilyn",
+      "repo": "cursor-rules",
+      "full_name": "Moreiramarilyn/cursor-rules",
+      "repo_url": "https://github.com/Moreiramarilyn/cursor-rules",
+      "stars": 435,
+      "description": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
+      "topics": [
+        "agent",
+        "beginner-cursor-rules",
+        "cursor",
+        "cursor-chinese-tutorial",
+        "cursor-pro",
+        "cursor-rules",
+        "cursor-rules-advanced-tutorial",
+        "cursor-rules-alternative",
+        "cursor-rules-basics",
+        "cursor-rules-desktop",
+        "cursor-rules-installation-guide",
+        "cursor-rules-review",
+        "cursor-rules-tutorial",
+        "developer-tools",
+        "github-copilot",
+        "ide",
+        "productivity",
+        "rules",
+        "security",
+        "windsurf"
+      ],
+      "deduced_category": "documents",
+      "deduced_category_ar": "المستندات والملفات",
+      "review_status": "pending_human_review",
+      "safety_warning": "Unverified prompt code. Requires manual review of SKILL.md before promoting to skills.json.",
+      "discovered_at": "2026-12-27T12:51:09.669Z"
+    },
+    {
       "owner": "griddynamics",
       "repo": "rosetta",
       "full_name": "griddynamics/rosetta",
@@ -1498,7 +1533,7 @@
       "discovered_at": "2026-11-01T15:40:43.819Z"
     }
   ],
-  "total_candidates": 51,
+  "total_candidates": 52,
   "quarantined_from_audit": [
     {
       "id": "git-workflow",
